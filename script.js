@@ -147,7 +147,7 @@ function syncContactContext() {
   if (source) source.value = selectedSource;
   if (context) {
     const label = offerLabels[selectedOffer] || '';
-    context.textContent = label ? 'Votre échange concerne ' + label + '. Aucun frais de création.' : '';
+    context.textContent = label ? 'Votre échange concerne ' + label + '. Aucun frais de création : seul le premier mois est réglé à la signature.' : '';
     context.hidden = !label;
   }
 }

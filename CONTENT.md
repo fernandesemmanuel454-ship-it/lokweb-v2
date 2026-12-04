@@ -30,7 +30,7 @@ Comment ça marche · Tarifs · Un exemple · Contact
 
 **Bouton secondaire :** Voir un exemple réalisé
 
-**Sous les boutons :** Un premier échange sans frais pour vérifier vos besoins et le périmètre. Aucun site complet n’est réalisé avant votre accord.
+**Sous les boutons :** Un premier échange sans frais pour vérifier vos besoins et le périmètre. Aucun site complet n’est réalisé avant votre accord et le règlement de votre premier mois.
 
 **Sous l’aperçu :** Schmoëtt, mon établissement à Schifflange.
 
@@ -86,7 +86,7 @@ Hébergement, entretien technique courant et sauvegarde du périmètre livré pe
 
 **Titre :** Zéro frais de création. Choisissez votre abonnement.
 
-**Introduction :** Votre site est créé sans frais de départ. Vous payez uniquement l’abonnement mensuel, à partir de la mise en ligne validée. Présence est sans engagement ; Business et Croissance, qui comprennent la boutique en ligne, demandent un engagement de 6 mois.
+**Introduction :** Aucun frais de création : vous réglez simplement votre premier mois d’abonnement à la signature pour lancer la création. Présence est sans engagement ; Business et Croissance, qui comprennent la boutique en ligne, demandent un engagement de 6 mois.
 
 **Présence — 59,90 € HT/mois — 0 € de création · sans engagement**
 Pour être trouvé et contacté facilement.
@@ -113,7 +113,7 @@ Pour faire venir de nouveaux clients chaque mois.
 Bouton : Choisir Croissance
 Note : Budget publicitaire versé à Google non compris.
 
-**Conditions :** Chaque abonnement commence à la mise en ligne validée et se paie mois par mois, d’avance. Pour Business et Croissance, la durée minimale est de 6 mois à partir de la mise en ligne ; ensuite, l’abonnement est résiliable chaque mois. Le nom de domaine et les travaux hors formule sont chiffrés avant votre accord. Les frais du service de paiement (Stripe) et le budget publicitaire restent à votre charge. L’absence de frais de création ne vaut pas achat du code du site.
+**Conditions :** Le premier mois de l’abonnement choisi se règle à la signature, par carte (Stripe) ; il couvre votre premier mois en ligne. Les mois suivants sont prélevés automatiquement, d’avance. Pour Business et Croissance, la durée minimale est de 6 mois à partir de la mise en ligne ; ensuite, l’abonnement est résiliable chaque mois. Le nom de domaine et les travaux hors formule sont chiffrés avant votre accord. Les frais du service de paiement (Stripe) et le budget publicitaire restent à votre charge. L’absence de frais de création ne vaut pas achat du code du site.
 
 **Lien :** Lire les conditions complètes
 
@@ -126,9 +126,9 @@ Note : Budget publicitaire versé à Google non compris.
 **Titre :** Quatre étapes, avec votre accord.
 
 1. **Un premier échange.** En 15 minutes, nous vérifions le besoin, les contenus disponibles et le budget. Un aperçu limité à un écran peut ensuite être présenté si cela aide votre décision.
-2. **Un périmètre écrit.** Vous choisissez votre formule et validez les pages, les options, le prix du domaine et les conditions. Aucun frais de création n’est demandé.
-3. **La création.** Première version sous sept jours ouvrés après votre accord écrit et la réception de tous les contenus et accès. Le calendrier est suspendu en attendant vos éléments ou validations.
-4. **Votre validation, puis le lancement.** Le site est publié après votre validation écrite. L’abonnement choisi commence à la mise en ligne. L’hébergement et le suivi prennent le relais.
+2. **Un périmètre écrit.** Vous choisissez votre formule et validez les pages, les options, le prix du domaine et les conditions. Aucun frais de création : vous réglez simplement votre premier mois d’abonnement pour lancer la création.
+3. **La création.** Première version sous sept jours ouvrés après votre accord écrit, le règlement du premier mois et la réception de tous les contenus et accès. Le calendrier est suspendu en attendant vos éléments ou validations.
+4. **Votre validation, puis le lancement.** Le site est publié après votre validation écrite. Votre premier mois, déjà réglé, démarre à la mise en ligne ; les mois suivants sont prélevés automatiquement. L’hébergement et le suivi prennent le relais.
 
 ## Questions fréquentes
 
@@ -142,7 +142,7 @@ La création est comprise dans votre abonnement, sans frais de départ. Elle cou
 
 **Quel est le coût total ?**
 
-Aucun frais de création ni de mise en service. Vous payez uniquement l’abonnement choisi, à partir de la mise en ligne validée : Présence à 59,90 € HT/mois, Business à 99,90 € HT/mois ou Croissance à 199,90 € HT/mois. Présence est sans engagement ; Business et Croissance ont une durée minimale de 6 mois, puis sont résiliables chaque mois. Le domaine, son renouvellement et toute option payante sont chiffrés avant votre accord. Les frais du service de paiement en ligne et le budget publicitaire Google restent à votre charge.
+Aucun frais de création ni de mise en service. Vous payez uniquement l’abonnement choisi : le premier mois à la signature pour lancer la création, puis chaque mois après la mise en ligne : Présence à 59,90 € HT/mois, Business à 99,90 € HT/mois ou Croissance à 199,90 € HT/mois. Présence est sans engagement ; Business et Croissance ont une durée minimale de 6 mois, puis sont résiliables chaque mois. Le domaine, son renouvellement et toute option payante sont chiffrés avant votre accord. Les frais du service de paiement en ligne et le budget publicitaire Google restent à votre charge.
 
 **Quelle formule choisir ?**
 
@@ -189,7 +189,7 @@ Indiquez votre entreprise et votre email. Je vous réponds sous un jour ouvré p
 | Votre site actuel, si vous en avez un | Facultatif | www.votre-entreprise.lu |
 | Votre besoin en quelques mots | Facultatif | Créer un site, présenter vos prestations, faciliter les demandes… |
 
-**Contexte après un bouton de formule :** Votre échange concerne l’abonnement Présence (59,90 € HT/mois, sans engagement) / Business (99,90 € HT/mois, engagement 6 mois) / Croissance (199,90 € HT/mois, engagement 6 mois). Aucun frais de création.
+**Contexte après un bouton de formule :** Votre échange concerne l’abonnement Présence (59,90 € HT/mois, sans engagement) / Business (99,90 € HT/mois, engagement 6 mois) / Croissance (199,90 € HT/mois, engagement 6 mois). Aucun frais de création : seul le premier mois est réglé à la signature.
 
 **Confidentialité :** Ces informations servent à répondre à votre demande. Confidentialité et droits.
 

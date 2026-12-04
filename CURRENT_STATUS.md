@@ -12,6 +12,8 @@ Point fait le 4 décembre 2026
 - `CONTENT.md` et `CLAUDE.md` resynchronisés.
 - Ajout le 4 déc. 2026 au soir : engagement de 6 mois pour Business et Croissance, affiché sur les cartes, dans la note sous la grille, dans les questions fréquentes, dans le formulaire et dans les CGV (articles 3 et 10). Le badge « Résiliable chaque mois » de la section À propos devient « 0 € de création ».
 
+- Ajout du 4 déc. 2026 à 23 h 50 : premier mois payé à la signature par Stripe. Mis à jour dans les tarifs, les étapes, les questions fréquentes, le formulaire et les CGV (articles 4, 6 et 8).
+
 ## Tests
 - Plus aucune mention de 290 € ni de « Business Local » dans le site.
 - Captures ordinateur (1366 px) et téléphone (390 px) vérifiées. Sur téléphone, les formules sont empilées et Business est bien en deuxième position, mise en avant.
