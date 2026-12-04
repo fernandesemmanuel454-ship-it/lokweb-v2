@@ -129,6 +129,13 @@ function trackContactEvent(name, parameters) {
 const contactForm = document.querySelector('.contact-form');
 const contactSources = new Set(['contact_direct', 'header', 'hero', 'tarifs', 'a_propos', 'footer_cta']);
 let selectedOffer = 'Général';
+// Formules proposées : 0 € de création, abonnement mensuel sans engagement.
+const offerKeys = { presence: 'Présence', business: 'Business', croissance: 'Croissance' };
+const offerLabels = {
+  'Présence': 'l’abonnement Présence (59,90 € HT/mois)',
+  'Business': 'l’abonnement Business (99,90 € HT/mois)',
+  'Croissance': 'l’abonnement Croissance (199,90 € HT/mois)'
+};
 let selectedSource = 'contact_direct';
 
 function syncContactContext() {
@@ -139,10 +146,9 @@ function syncContactContext() {
   if (offer) offer.value = selectedOffer;
   if (source) source.value = selectedSource;
   if (context) {
-    context.textContent = selectedOffer === 'Business Local'
-      ? 'Votre échange concerne Business Local : 290 € HT de mise en service puis 99 € HT/mois.'
-      : '';
-    context.hidden = selectedOffer !== 'Business Local';
+    const label = offerLabels[selectedOffer] || '';
+    context.textContent = label ? 'Votre échange concerne ' + label + '. Aucun frais de création.' : '';
+    context.hidden = !label;
   }
 }
 
@@ -213,10 +219,10 @@ document.addEventListener('click', (e) => {
   if (href === '#contact' && contactForm) {
     const source = contactSources.has(link.dataset.contactSource)
       ? link.dataset.contactSource : 'contact_direct';
-    if (link.dataset.offer === 'business-local') {
-      selectedOffer = 'Business Local';
+    if (offerKeys[link.dataset.offer]) {
+      selectedOffer = offerKeys[link.dataset.offer];
       selectedSource = source;
-    } else if (selectedOffer !== 'Business Local') {
+    } else if (!offerLabels[selectedOffer]) {
       selectedSource = source;
     }
     syncContactContext();

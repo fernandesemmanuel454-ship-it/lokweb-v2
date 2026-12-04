@@ -1,0 +1,21 @@
+# CURRENT_STATUS — lokweb.lu
+
+Point fait le 4 décembre 2026
+
+## Travail fait (branche `feat/abonnement-sans-frais-3-formules`)
+- Accueil : suppression des 290 € et nouvelle promesse « Votre site professionnel livré en 7 jours. Zéro frais de création. Vous ne payez que l'abonnement. »
+- Section Schmoëtt : la phrase d'avertissement est remplacée par « l'exemple exact de l'abonnement Business ».
+- Tarifs : grille en 3 colonnes (Présence 59,90 € / Business 99,90 € mis en avant / Croissance 199,90 € HT/mois), « 0 € de création » sur chaque formule.
+- Étapes, questions fréquentes (nouvelle question « Quelle formule choisir ? »), description Google et partages, données structurées : alignés sur le nouveau modèle.
+- Formulaire : le bouton de chaque formule indique la formule choisie dans la demande reçue.
+- CGV, articles 2, 3, 4, 6, 7 et 8 : alignées (plus de mise en service, trois formules, frais Stripe et budget Google à la charge du client).
+- `CONTENT.md` et `CLAUDE.md` resynchronisés.
+
+## Tests
+- Plus aucune mention de 290 € ni de « Business Local » dans le site.
+- Captures ordinateur (1366 px) et téléphone (390 px) vérifiées. Sur téléphone, les formules sont empilées et Business est bien en deuxième position, mise en avant.
+- Aucune erreur JavaScript. Le choix d'une formule s'affiche bien dans le formulaire de contact.
+
+## Blocages / à faire
+- Validation visuelle d'Emmanuel sur le lien d'aperçu Vercel, puis fusion dans `main` (mise en ligne).
+- CGV à faire relire par un avocat avant le premier client.

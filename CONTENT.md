@@ -1,12 +1,12 @@
 # LokWeb — Textes du site
 
-Contenu Business Local du 11 septembre 2026. Relire et modifier ici avant de reporter dans `index.html` ; les messages du formulaire figurent dans `script.js`. Les conditions complètes sont dans `cgv.html`.
+Contenu « 0 € de création + 3 abonnements » du 4 décembre 2026. Relire et modifier ici avant de reporter dans `index.html` ; les messages du formulaire figurent dans `script.js`. Les conditions complètes sont dans `cgv.html`.
 
 ## Titre et description pour les recherches et les partages
 
-**Titre :** LokWeb | Business Local — Votre site professionnel au Luxembourg
+**Titre :** LokWeb | Votre site professionnel au Luxembourg, sans frais de création
 
-**Description :** Site professionnel pour artisans et petites entreprises au Luxembourg. Business Local : 290 € HT de mise en service, puis 99 € HT/mois. Résiliable chaque mois.
+**Description :** Sites professionnels pour restaurants, snacks et petites entreprises au Luxembourg. Zéro frais de création : abonnement dès 59,90 € HT/mois, sans engagement.
 
 ## Navigation principale
 
@@ -22,9 +22,9 @@ Comment ça marche · Tarifs · Un exemple · Contact
 
 **Présentation :** Artisan ou petite entreprise au Luxembourg ? Je prépare un site clair avec vos prestations, vos réalisations et un contact simple sur mobile. Vous vous concentrez sur votre activité ; je m’occupe du site et des mises à jour prévues.
 
-**Prix :** Business Local : 290 € HT de mise en service, puis 99 € HT/mois.
+**Promesse :** Votre site professionnel livré en 7 jours. Zéro frais de création. Vous ne payez que l’abonnement.
 
-**Précision :** Résiliable chaque mois. Sur douze mois : 1 478 € HT, hors nom de domaine et options acceptées.
+**Précision :** À partir de 59,90 € HT/mois, sans engagement. Première version sous 7 jours ouvrés après réception de vos contenus.
 
 **Bouton principal :** Parlons de votre site en 15 minutes
 
@@ -44,13 +44,13 @@ Comment ça marche · Tarifs · Un exemple · Contact
 
 Un projet à Schifflange pour voir mon travail, de la présentation mobile au parcours de commande. Il s’agit de mon propre établissement, pas d’un témoignage de client LokWeb indépendant.
 
-Les fonctions de commande et de paiement de ce projet dépassent le périmètre de Business Local et nécessitent une proposition distincte.
+Schmoëtt est l’exemple exact de ce que vous obtenez avec notre abonnement Business. Un parcours de commande complet pour convertir vos visiteurs en clients.
 
 **Lien :** Voir le site Schmoëtt — https://schmoett.lu/
 
 ## Services
 
-**Label :** Business Local
+**Label :** Inclus dans chaque abonnement
 
 **Titre :** Un site clair. Un interlocuteur. Un suivi prévu.
 
@@ -84,30 +84,40 @@ Hébergement, entretien technique courant et sauvegarde du périmètre livré pe
 
 **Label :** Le prix complet, dès le départ
 
-**Titre :** Une offre pour démarrer sur des bases claires.
+**Titre :** Zéro frais de création. Choisissez votre abonnement.
 
-**Offre :** Business Local — Site professionnel en abonnement
+**Introduction :** Votre site est créé sans frais de départ. Vous payez uniquement l’abonnement mensuel, à partir de la mise en ligne validée. Sans engagement, résiliable chaque mois.
 
-**Prix :** 290 € HT de mise en service, puis 99 € HT/mois. Résiliable chaque mois.
+**Présence — 59,90 € HT/mois — 0 € de création**
+Pour être trouvé et contacté facilement.
+- Site vitrine jusqu’à 5 pages
+- Adapté au téléphone
+- Bouton WhatsApp
+- Hébergement et suivi mensuel
+Bouton : Choisir Présence
 
-**Total :** Sur douze mois : 1 478 € HT, hors nom de domaine et options acceptées.
+**Business — 99,90 € HT/mois — 0 € de création — badge « Recommandé » (mise en avant)**
+Pour présenter votre offre et recevoir des commandes payées directement.
+- Tout Présence, plus :
+- Catalogue ou menu en ligne
+- Paiement en ligne par carte et Apple Pay (Stripe)
+- Prise de commande directe
+Bouton : Choisir Business
 
-**Boutons :** Parlons de Business Local · Échanger sur WhatsApp
+**Croissance — 199,90 € HT/mois — 0 € de création**
+Pour faire venir de nouveaux clients chaque mois.
+- Tout Business, plus :
+- Campagnes Google Ads locales
+- Gestion de votre fiche Google
+- Optimisation avancée pour Google (SEO)
+Bouton : Choisir Croissance
+Note : Budget publicitaire versé à Google non compris.
 
-**Votre abonnement comprend :**
-
-- Jusqu’à 5 pages commerciales en français, pour un établissement ou une activité principale.
-- Jusqu’à 2 pages légales supplémentaires avec vos textes fournis ou validés.
-- Préparation des contenus fournis, dans les limites précisées ci-dessus, et 2 séries de retours.
-- Site mobile, contact simple et préparation technique de base pour les moteurs de recherche.
-- Hébergement, entretien technique courant et sauvegarde pendant l’abonnement.
-- 30 minutes de modifications courantes par mois, non cumulables.
-
-Les 290 € sont réglés après acceptation écrite et avant la production complète. Les 99 €/mois commencent à la mise en ligne validée, puis sont facturés mensuellement d’avance. La mise en service ne constitue pas l’achat du code du site.
+**Conditions :** Chaque abonnement commence à la mise en ligne validée et se paie mois par mois, d’avance. Le nom de domaine et les travaux hors formule sont chiffrés avant votre accord. Les frais du service de paiement (Stripe) et le budget publicitaire restent à votre charge. L’absence de frais de création ne vaut pas achat du code du site.
 
 **Lien :** Lire les conditions complètes
 
-**Exclusions :** Le nom de domaine, les licences payantes et les travaux supplémentaires sont chiffrés avant votre accord. Publicité, réseaux sociaux, rédaction spécialisée, traductions, photographie, boutique, paiement en ligne et développements métier spécifiques ne sont pas compris.
+**Sous la grille :** Une question sur les formules ? Échanger sur WhatsApp
 
 ## Comment ça marche
 
@@ -116,9 +126,9 @@ Les 290 € sont réglés après acceptation écrite et avant la production comp
 **Titre :** Quatre étapes, avec votre accord.
 
 1. **Un premier échange.** En 15 minutes, nous vérifions le besoin, les contenus disponibles et le budget. Un aperçu limité à un écran peut ensuite être présenté si cela aide votre décision.
-2. **Un périmètre écrit.** Vous validez les pages, les options, le prix du domaine et les conditions. Les 290 € de mise en service sont réglés après cet accord, avant la production complète.
-3. **La création.** Première version sous sept jours ouvrés après paiement et réception de tous les contenus et accès. Le calendrier est suspendu en attendant vos éléments ou validations.
-4. **Votre validation, puis le lancement.** Le site est publié après votre validation écrite. L’abonnement de 99 € HT/mois commence à la mise en ligne. L’hébergement et le suivi prennent le relais.
+2. **Un périmètre écrit.** Vous choisissez votre formule et validez les pages, les options, le prix du domaine et les conditions. Aucun frais de création n’est demandé.
+3. **La création.** Première version sous sept jours ouvrés après votre accord écrit et la réception de tous les contenus et accès. Le calendrier est suspendu en attendant vos éléments ou validations.
+4. **Votre validation, puis le lancement.** Le site est publié après votre validation écrite. L’abonnement choisi commence à la mise en ligne. L’hébergement et le suivi prennent le relais.
 
 ## Questions fréquentes
 
@@ -128,11 +138,15 @@ Les 290 € sont réglés après acceptation écrite et avant la production comp
 
 **Que comprend la création de mon site ?**
 
-Jusqu’à cinq pages commerciales en français et deux pages légales supplémentaires pour un établissement ou une activité principale. Nous partons de vos informations et photos, avec une réécriture légère, jusqu’à 1 200 mots et 15 photos, et deux séries de retours regroupés. Le périmètre est écrit avant votre accord.
+La création est comprise dans votre abonnement, sans frais de départ. Elle couvre jusqu’à cinq pages commerciales en français et deux pages légales supplémentaires pour un établissement ou une activité principale. Nous partons de vos informations et photos, avec une réécriture légère, jusqu’à 1 200 mots et 15 photos, et deux séries de retours regroupés. Le périmètre est écrit avant votre accord.
 
 **Quel est le coût total ?**
 
-290 € HT de mise en service, puis 99 € HT/mois à partir de la mise en ligne validée. Cela représente 1 478 € HT sur douze mois, sans engagement de douze mois. Le domaine, son renouvellement et toute option payante sont chiffrés avant votre accord.
+Aucun frais de création ni de mise en service. Vous payez uniquement l’abonnement choisi, à partir de la mise en ligne validée : Présence à 59,90 € HT/mois, Business à 99,90 € HT/mois ou Croissance à 199,90 € HT/mois. Sans engagement, résiliable chaque mois. Le domaine, son renouvellement et toute option payante sont chiffrés avant votre accord. Les frais du service de paiement en ligne et le budget publicitaire Google restent à votre charge.
+
+**Quelle formule choisir ?**
+
+Présence si vous voulez surtout être trouvé et contacté. Business si vous voulez montrer votre carte ou votre catalogue et recevoir des commandes payées directement sur votre site. Croissance si vous voulez en plus que nous fassions venir de nouveaux clients avec Google. Vous pouvez passer à une formule supérieure à tout moment.
 
 **Comment fonctionnent les modifications ?**
 
@@ -175,7 +189,7 @@ Indiquez votre entreprise et votre email. Je vous réponds sous un jour ouvré p
 | Votre site actuel, si vous en avez un | Facultatif | www.votre-entreprise.lu |
 | Votre besoin en quelques mots | Facultatif | Créer un site, présenter vos prestations, faciliter les demandes… |
 
-**Contexte après un bouton Business Local :** Votre échange concerne Business Local : 290 € HT de mise en service puis 99 € HT/mois.
+**Contexte après un bouton de formule :** Votre échange concerne l’abonnement Présence (59,90 € HT/mois) / Business (99,90 € HT/mois) / Croissance (199,90 € HT/mois). Aucun frais de création.
 
 **Confidentialité :** Ces informations servent à répondre à votre demande. Confidentialité et droits.
 
@@ -206,7 +220,7 @@ Indiquez votre entreprise et votre email. Je vous réponds sous un jour ouvré p
 
 **Contact général :** Bonjour Emmanuel, je souhaite échanger au sujet du site de mon entreprise.
 
-**Offre Business Local :** Bonjour Emmanuel, je souhaite échanger au sujet de Business Local : 290 € HT de mise en service puis 99 € HT/mois.
+**Tarifs :** Bonjour Emmanuel, je souhaite échanger sur les abonnements LokWeb sans frais de création.
 
 **Restaurant :** Bonjour Emmanuel, je souhaite faire le point sur le menu et le site de mon restaurant.
 

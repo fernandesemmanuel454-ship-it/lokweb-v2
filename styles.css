@@ -1042,3 +1042,28 @@ img { max-width: 100%; display: block; }
   .footer-inner { flex-direction: column; }
   .footer-links { flex-direction: column; gap: 32px; }
 }
+
+/* ---- Trois abonnements (0 € de création) ---- */
+#tarifs .section-sub { max-width: 640px; margin-left: auto; margin-right: auto; }
+#tarifs .pricing-grid { max-width: 1040px; align-items: center; }
+.pricing-setup { display: inline-block; align-self: flex-start; font-size: .78rem; font-weight: 600; color: var(--text-dark); background: #F0F3FF; border-radius: 999px; padding: 4px 12px; margin-bottom: 14px; }
+.pricing-featured { background: #F7F9FF; padding: 52px 34px 44px; z-index: 1; }
+.pricing-featured .price-amount { color: var(--primary); }
+.pricing-featured .pricing-setup { background: var(--white); color: var(--primary); }
+.pricing-features li { align-items: flex-start; line-height: 1.45; }
+.pricing-features li svg, .pricing-features li i { margin-top: 2px; }
+.pricing-features-lead { color: var(--text-dark); }
+.pricing-card-note { font-size: .76rem; color: var(--text-muted); margin-top: 12px; text-align: center; }
+.pricing-whatsapp { text-align: center; margin-top: 8px; }
+.pricing-whatsapp .offer-whatsapp { display: inline-flex; }
+@media (min-width: 861px) {
+  .pricing-grid .pricing-featured, .pricing-grid .pricing-featured.fade-up.visible { transform: scale(1.06); box-shadow: 0 14px 44px rgba(47,92,255,.18); }
+  .pricing-grid .pricing-featured.fade-up.visible:hover { transform: scale(1.06) translateY(-4px); }
+}
+@media (max-width: 860px) {
+  #tarifs .pricing-grid { align-items: stretch; gap: 32px; }
+  .pricing-featured { box-shadow: 0 10px 36px rgba(47,92,255,.16); }
+}
+@media (max-width: 640px) {
+  .pricing-featured { padding: 44px 24px 32px; }
+}
