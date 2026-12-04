@@ -15,6 +15,7 @@ Point fait le 5 décembre 2026 (00 h 10)
 - Ajout du 4 déc. 2026 à 23 h 50 : premier mois payé à la signature par Stripe. Mis à jour dans les tarifs, les étapes, les questions fréquentes, le formulaire et les CGV (articles 4, 6 et 8).
 - 4 déc. 2026, 23 h 55 : mis en ligne en production sur lokweb.lu et www.lokweb.lu (vérifié : plus de 290 €, trois formules affichées).
 - 5 déc. 2026 : validation tacite à 15 jours ajoutée (CGV, article 6 ; étape 4 du site).
+- 5 déc. 2026, 00 h 15 : CGV — clients professionnels sans droit de rétractation (article 1), mois restants exigibles si le paiement échoue sans régularisation sous 8 jours (article 10).
 
 ## Tests
 - Plus aucune mention de 290 € ni de « Business Local » dans le site.
