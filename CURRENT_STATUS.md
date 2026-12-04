@@ -1,6 +1,6 @@
 # CURRENT_STATUS — lokweb.lu
 
-Point fait le 4 décembre 2026
+Point fait le 5 décembre 2026 (00 h 10)
 
 ## Travail fait (branche `feat/abonnement-sans-frais-3-formules`)
 - Accueil : suppression des 290 € et nouvelle promesse « Votre site professionnel livré en 7 jours. Zéro frais de création. Vous ne payez que l'abonnement. »
@@ -13,6 +13,8 @@ Point fait le 4 décembre 2026
 - Ajout le 4 déc. 2026 au soir : engagement de 6 mois pour Business et Croissance, affiché sur les cartes, dans la note sous la grille, dans les questions fréquentes, dans le formulaire et dans les CGV (articles 3 et 10). Le badge « Résiliable chaque mois » de la section À propos devient « 0 € de création ».
 
 - Ajout du 4 déc. 2026 à 23 h 50 : premier mois payé à la signature par Stripe. Mis à jour dans les tarifs, les étapes, les questions fréquentes, le formulaire et les CGV (articles 4, 6 et 8).
+- 4 déc. 2026, 23 h 55 : mis en ligne en production sur lokweb.lu et www.lokweb.lu (vérifié : plus de 290 €, trois formules affichées).
+- 5 déc. 2026 : validation tacite à 15 jours ajoutée (CGV, article 6 ; étape 4 du site).
 
 ## Tests
 - Plus aucune mention de 290 € ni de « Business Local » dans le site.
@@ -20,5 +22,5 @@ Point fait le 4 décembre 2026
 - Aucune erreur JavaScript. Le choix d'une formule s'affiche bien dans le formulaire de contact.
 
 ## Blocages / à faire
-- Validation visuelle d'Emmanuel sur le lien d'aperçu Vercel, puis fusion dans `main` (mise en ligne).
-- CGV à faire relire par un avocat avant le premier client.
+- CGV à faire relire par un avocat avant le premier client : premier mois à la signature, 6 mois, validation tacite à 15 jours, Stripe et budget Google.
+- À construire au premier client Business : suspension automatique si le prélèvement Stripe échoue.

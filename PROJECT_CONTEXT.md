@@ -1,6 +1,6 @@
 # PROJECT_CONTEXT — lokweb.lu
 
-Dernière mise à jour : 4 décembre 2026
+Dernière mise à jour : 5 décembre 2026
 
 ## Faits vérifiés
 - Site vitrine de LokWeb en HTML/CSS/JS sans framework, déployé par Vercel depuis la branche `main` du dépôt GitHub `lokweb-v2`.
@@ -14,6 +14,7 @@ Dernière mise à jour : 4 décembre 2026
 - 4 déc. 2026 (23 h 50) : le premier mois de l'abonnement choisi se paie à la signature, par Stripe. Il compte dans les 6 mois et n'est pas remboursé si le client abandonne en cours de création. Argument commercial : « Aucun frais de création, vous payez juste votre premier mois d'abonnement pour lancer la machine ».
 - 4 déc. 2026 : règle de production Business, aucun sur-mesure. On clone la base Schmoëtt (Vercel + Stripe + Apple Pay) et on change seulement la charte, le logo et les produits. Objectif : moins de 8 h par boutique, soit environ 54 €/h sur 6 mois.
 - 4 déc. 2026 : à construire au premier client Business : la suspension automatique du site ou de la boutique si le prélèvement Stripe échoue ou est bloqué. L'article 9 des CGV autorise déjà la suspension après notification.
+- 5 déc. 2026 : ajout de la clause de validation tacite à 15 jours (CGV, article 6 ; étape 4 sur le site).
 - 4 déc. 2026 : le badge de la formule Business affiche « Recommandé » et non « Le plus choisi ». Il n'y a encore aucun client, donc « Le plus choisi » serait une affirmation fausse.
 - 4 déc. 2026 : le H1 d'accueil reste orienté bénéfice client (règle de `CLAUDE.md`). La promesse « livré en 7 jours / zéro frais de création » est placée juste en dessous, en gros.
 
@@ -23,5 +24,6 @@ Dernière mise à jour : 4 décembre 2026
 
 ## Problèmes ouverts
 - Les CGV modifiées le 4 déc. 2026 doivent être relues par un avocat luxembourgeois avant le premier client.
-- Réglé le 4 déc. 2026 : le premier mois est payé à la signature. Reste ouvert : un client qui ne valide jamais la première version bloque la mise en ligne. Une validation tacite (par exemple au bout de 15 jours sans réponse) n'est pas encore prévue dans les CGV.
+- Réglé le 4 déc. 2026 : le premier mois est payé à la signature.
+- Réglé le 5 déc. 2026 : validation tacite après 15 jours calendaires sans réponse à une version envoyée (CGV, article 6). La date de mise en ligne fait alors démarrer l'abonnement et les 6 mois. Chaque envoi de version doit rappeler ce délai par écrit.
 - La clause des 6 mois (article 10 des CGV) doit être validée par un avocat luxembourgeois.

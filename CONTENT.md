@@ -128,7 +128,7 @@ Note : Budget publicitaire versé à Google non compris.
 1. **Un premier échange.** En 15 minutes, nous vérifions le besoin, les contenus disponibles et le budget. Un aperçu limité à un écran peut ensuite être présenté si cela aide votre décision.
 2. **Un périmètre écrit.** Vous choisissez votre formule et validez les pages, les options, le prix du domaine et les conditions. Aucun frais de création : vous réglez simplement votre premier mois d’abonnement pour lancer la création.
 3. **La création.** Première version sous sept jours ouvrés après votre accord écrit, le règlement du premier mois et la réception de tous les contenus et accès. Le calendrier est suspendu en attendant vos éléments ou validations.
-4. **Votre validation, puis le lancement.** Le site est publié après votre validation écrite. Votre premier mois, déjà réglé, démarre à la mise en ligne ; les mois suivants sont prélevés automatiquement. L’hébergement et le suivi prennent le relais.
+4. **Votre validation, puis le lancement.** Le site est publié après votre validation écrite, ou automatiquement si nous n’avons pas de retour de votre part 15 jours après l’envoi de la version à valider. Votre premier mois, déjà réglé, démarre à la mise en ligne ; les mois suivants sont prélevés automatiquement. L’hébergement et le suivi prennent le relais.
 
 ## Questions fréquentes
 
