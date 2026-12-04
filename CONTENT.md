@@ -6,7 +6,7 @@ Contenu « 0 € de création + 3 abonnements » du 4 décembre 2026. Relire et 
 
 **Titre :** LokWeb | Votre site professionnel au Luxembourg, sans frais de création
 
-**Description :** Sites professionnels pour restaurants, snacks et petites entreprises au Luxembourg. Zéro frais de création : abonnement dès 59,90 € HT/mois, sans engagement.
+**Description :** Sites professionnels pour restaurants, snacks et petites entreprises au Luxembourg. Zéro frais de création : abonnement dès 59,90 € HT/mois.
 
 ## Navigation principale
 
@@ -86,9 +86,9 @@ Hébergement, entretien technique courant et sauvegarde du périmètre livré pe
 
 **Titre :** Zéro frais de création. Choisissez votre abonnement.
 
-**Introduction :** Votre site est créé sans frais de départ. Vous payez uniquement l’abonnement mensuel, à partir de la mise en ligne validée. Sans engagement, résiliable chaque mois.
+**Introduction :** Votre site est créé sans frais de départ. Vous payez uniquement l’abonnement mensuel, à partir de la mise en ligne validée. Présence est sans engagement ; Business et Croissance, qui comprennent la boutique en ligne, demandent un engagement de 6 mois.
 
-**Présence — 59,90 € HT/mois — 0 € de création**
+**Présence — 59,90 € HT/mois — 0 € de création · sans engagement**
 Pour être trouvé et contacté facilement.
 - Site vitrine jusqu’à 5 pages
 - Adapté au téléphone
@@ -96,7 +96,7 @@ Pour être trouvé et contacté facilement.
 - Hébergement et suivi mensuel
 Bouton : Choisir Présence
 
-**Business — 99,90 € HT/mois — 0 € de création — badge « Recommandé » (mise en avant)**
+**Business — 99,90 € HT/mois — 0 € de création · engagement 6 mois — badge « Recommandé » (mise en avant)**
 Pour présenter votre offre et recevoir des commandes payées directement.
 - Tout Présence, plus :
 - Catalogue ou menu en ligne
@@ -104,7 +104,7 @@ Pour présenter votre offre et recevoir des commandes payées directement.
 - Prise de commande directe
 Bouton : Choisir Business
 
-**Croissance — 199,90 € HT/mois — 0 € de création**
+**Croissance — 199,90 € HT/mois — 0 € de création · engagement 6 mois**
 Pour faire venir de nouveaux clients chaque mois.
 - Tout Business, plus :
 - Campagnes Google Ads locales
@@ -113,7 +113,7 @@ Pour faire venir de nouveaux clients chaque mois.
 Bouton : Choisir Croissance
 Note : Budget publicitaire versé à Google non compris.
 
-**Conditions :** Chaque abonnement commence à la mise en ligne validée et se paie mois par mois, d’avance. Le nom de domaine et les travaux hors formule sont chiffrés avant votre accord. Les frais du service de paiement (Stripe) et le budget publicitaire restent à votre charge. L’absence de frais de création ne vaut pas achat du code du site.
+**Conditions :** Chaque abonnement commence à la mise en ligne validée et se paie mois par mois, d’avance. Pour Business et Croissance, la durée minimale est de 6 mois à partir de la mise en ligne ; ensuite, l’abonnement est résiliable chaque mois. Le nom de domaine et les travaux hors formule sont chiffrés avant votre accord. Les frais du service de paiement (Stripe) et le budget publicitaire restent à votre charge. L’absence de frais de création ne vaut pas achat du code du site.
 
 **Lien :** Lire les conditions complètes
 
@@ -142,7 +142,7 @@ La création est comprise dans votre abonnement, sans frais de départ. Elle cou
 
 **Quel est le coût total ?**
 
-Aucun frais de création ni de mise en service. Vous payez uniquement l’abonnement choisi, à partir de la mise en ligne validée : Présence à 59,90 € HT/mois, Business à 99,90 € HT/mois ou Croissance à 199,90 € HT/mois. Sans engagement, résiliable chaque mois. Le domaine, son renouvellement et toute option payante sont chiffrés avant votre accord. Les frais du service de paiement en ligne et le budget publicitaire Google restent à votre charge.
+Aucun frais de création ni de mise en service. Vous payez uniquement l’abonnement choisi, à partir de la mise en ligne validée : Présence à 59,90 € HT/mois, Business à 99,90 € HT/mois ou Croissance à 199,90 € HT/mois. Présence est sans engagement ; Business et Croissance ont une durée minimale de 6 mois, puis sont résiliables chaque mois. Le domaine, son renouvellement et toute option payante sont chiffrés avant votre accord. Les frais du service de paiement en ligne et le budget publicitaire Google restent à votre charge.
 
 **Quelle formule choisir ?**
 
@@ -154,7 +154,7 @@ Vous disposez de 30 minutes par mois, non cumulables, pour modifier des textes, 
 
 **Que se passe-t-il si j’arrête ?**
 
-Vous résiliez par email. Le service et le site sont désactivés à la fin de la période mensuelle déjà payée. Vous conservez le domaine enregistré à votre nom et vos textes et photos. Vous pouvez demander l’export de vos contenus et données exportables dans les 30 jours suivant la fin du service. Le code, les outils et les licences non transférables ne sont pas cédés ; une migration ou un achat du site demande un accord distinct.
+Vous résiliez par email. Avec Présence, c’est possible chaque mois. Avec Business ou Croissance, la résiliation est possible à partir de la fin des 6 premiers mois ; si vous arrêtez avant, les mois restants jusqu’au sixième restent dus. Le service et le site sont désactivés à la fin de la période mensuelle déjà payée. Vous conservez le domaine enregistré à votre nom et vos textes et photos. Vous pouvez demander l’export de vos contenus et données exportables dans les 30 jours suivant la fin du service. Le code, les outils et les licences non transférables ne sont pas cédés ; une migration ou un achat du site demande un accord distinct.
 
 ## À propos
 
@@ -168,7 +168,7 @@ Mon objectif est simple : créer des sites utiles, clairs et pensés pour aider 
 
 Basé à Schifflange, je m’adresse aux commerçants et artisans du Luxembourg francophone.
 
-**Badges :** Basé au Luxembourg · Résiliable chaque mois · Un seul interlocuteur
+**Badges :** Basé au Luxembourg · 0 € de création · Un seul interlocuteur
 
 **Bouton :** Me contacter directement
 
@@ -189,7 +189,7 @@ Indiquez votre entreprise et votre email. Je vous réponds sous un jour ouvré p
 | Votre site actuel, si vous en avez un | Facultatif | www.votre-entreprise.lu |
 | Votre besoin en quelques mots | Facultatif | Créer un site, présenter vos prestations, faciliter les demandes… |
 
-**Contexte après un bouton de formule :** Votre échange concerne l’abonnement Présence (59,90 € HT/mois) / Business (99,90 € HT/mois) / Croissance (199,90 € HT/mois). Aucun frais de création.
+**Contexte après un bouton de formule :** Votre échange concerne l’abonnement Présence (59,90 € HT/mois, sans engagement) / Business (99,90 € HT/mois, engagement 6 mois) / Croissance (199,90 € HT/mois, engagement 6 mois). Aucun frais de création.
 
 **Confidentialité :** Ces informations servent à répondre à votre demande. Confidentialité et droits.
 

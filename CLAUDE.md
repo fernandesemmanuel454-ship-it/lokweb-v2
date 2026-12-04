@@ -12,7 +12,7 @@ Agence web luxembourgeoise qui vend des sites en abonnement mensuel à des comme
 Proposition de valeur :
 - Site pro livré en 7 jours
 - 0 € de création, abonnement à partir de 59,90 € HT/mois
-- Sans engagement
+- Présence sans engagement ; Business et Croissance (boutique en ligne) : engagement de 6 mois
 - Tout inclus (création, hébergement, maintenance)
 
 ## Les 2 sites existants
@@ -77,9 +77,9 @@ Règle d'or : 80% noir/blanc/gris, 15% bleu primaire, 5% ambre d'accent.
 3. « Comment ça marche » fond clair : 4 étapes
 4. Services fond sombre : 6 cartes avec icônes Lucide ambre
 5. Pourquoi LokWeb fond clair : tableau comparatif (Agence classique vs LokWeb, incluant la ligne « Mise en service : WhatsApp suffit »)
-6. Tarifs fond clair : 3 abonnements sans frais de création (Présence 59,90 € / Business 99,90 € mis en avant / Croissance 199,90 € HT/mois), sans engagement — décision du 4 décembre 2026
+6. Tarifs fond clair : 3 abonnements sans frais de création (Présence 59,90 € sans engagement / Business 99,90 € mis en avant / Croissance 199,90 € HT/mois, ces deux dernières avec engagement de 6 mois) — décisions du 4 décembre 2026
 7. Projets récents fond sombre : 1 carte (Schmoett) présentée comme référence neutre, sans revendication d'appartenance.
-8. À propos fond clair : Emmanuel + monogramme EF + badges « Basé au Luxembourg / Sans engagement / Un seul interlocuteur »
+8. À propos fond clair : Emmanuel + monogramme EF + badges « Basé au Luxembourg / 0 € de création / Un seul interlocuteur »
 9. Process fond clair : 4 étapes (Échange, Maquette, Développement, Mise en ligne)
 10. CTA final fond sombre
 11. Contact fond clair : email, WhatsApp, téléphone, adresse + formulaire

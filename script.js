@@ -132,9 +132,9 @@ let selectedOffer = 'Général';
 // Formules proposées : 0 € de création, abonnement mensuel sans engagement.
 const offerKeys = { presence: 'Présence', business: 'Business', croissance: 'Croissance' };
 const offerLabels = {
-  'Présence': 'l’abonnement Présence (59,90 € HT/mois)',
-  'Business': 'l’abonnement Business (99,90 € HT/mois)',
-  'Croissance': 'l’abonnement Croissance (199,90 € HT/mois)'
+  'Présence': 'l’abonnement Présence (59,90 € HT/mois, sans engagement)',
+  'Business': 'l’abonnement Business (99,90 € HT/mois, engagement 6 mois)',
+  'Croissance': 'l’abonnement Croissance (199,90 € HT/mois, engagement 6 mois)'
 };
 let selectedSource = 'contact_direct';
 

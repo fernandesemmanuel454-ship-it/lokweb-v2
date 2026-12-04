@@ -10,6 +10,7 @@ Point fait le 4 décembre 2026
 - Formulaire : le bouton de chaque formule indique la formule choisie dans la demande reçue.
 - CGV, articles 2, 3, 4, 6, 7 et 8 : alignées (plus de mise en service, trois formules, frais Stripe et budget Google à la charge du client).
 - `CONTENT.md` et `CLAUDE.md` resynchronisés.
+- Ajout le 4 déc. 2026 au soir : engagement de 6 mois pour Business et Croissance, affiché sur les cartes, dans la note sous la grille, dans les questions fréquentes, dans le formulaire et dans les CGV (articles 3 et 10). Le badge « Résiliable chaque mois » de la section À propos devient « 0 € de création ».
 
 ## Tests
 - Plus aucune mention de 290 € ni de « Business Local » dans le site.
